@@ -41,6 +41,15 @@ a {
   color: inherit;
   text-decoration: none;
 }
+<<<<<<< HEAD
+=======
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.1rem;
+}
+
+>>>>>>> 193002f (Scaffold Next.js + TypeScript app)
 
 @media (prefers-color-scheme: dark) {
   html {
